@@ -130,6 +130,19 @@ export default function AIMLPortfolio() {
     },
     {
       id: 8,
+      title: "What's on Flowers Chatbot",
+      category: "Conversational AI",
+      description: "No-code customer service assistant for a fictional flower shop, built with IBM watsonx Assistant and embedded in a WordPress site. Finds stores and opening hours across five cities, remembers the chosen city, and recommends bouquets by occasion.",
+      tech: ["IBM watsonx Assistant", "Conversation Design", "Intents & Entities", "WordPress", "No-code"],
+      metrics: "11 actions with context carried across the conversation; tested with a 9-step script plus typo, gibberish and out-of-scope cases",
+      impact: "Demo project (fictional shop) showing conversation design, fallback handling and documented testing",
+      github: "https://github.com/Ayomide513/whats-on-flowers-chatbot",
+      live: "https://flowers1.wordbox.intela.io/arczxy/",
+      icon: Bot,
+      color: "indigo"
+    },
+    {
+      id: 9,
       title: "Mental Health Assistant",
       category: "AI & Healthcare",
       description: "AI-powered conversational chatbot for student mental health screening. Uses XGBoost ML model trained on 100K students to predict depression risk through natural conversation and provides personalized wellness recommendations.",
