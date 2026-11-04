@@ -137,7 +137,6 @@ export default function AIMLPortfolio() {
       metrics: "11 actions with context carried across the conversation; tested with a 9-step script plus typo, gibberish and out-of-scope cases",
       impact: "Demo project (fictional shop) showing conversation design, fallback handling and documented testing",
       github: "https://github.com/Ayomide513/whats-on-flowers-chatbot",
-      live: "https://flowers1.wordbox.intela.io/arczxy/",
       icon: Bot,
       color: "indigo"
     },
