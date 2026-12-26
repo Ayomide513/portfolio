@@ -326,7 +326,7 @@ function App() {
       </main>
 
       <footer className="foot">
-        <p>© 2026 {NAME} · AI/ML Engineer (NLP)</p>
+        <p>© 2027 {NAME} · AI/ML Engineer (NLP)</p>
         <nav aria-label="Social links">
           {socialLinks.map((link) => (
             <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>
